@@ -1,0 +1,1107 @@
+{
+  "name": "rt_pong_learn",
+  "body": {
+    "experiment": "rt_pong_learn",
+    "rematch_seed7": {
+      "seed": 7,
+      "ticks": 5241,
+      "score": {
+        "left": 7,
+        "right": 3
+      },
+      "winner": "left",
+      "ball": {
+        "x": 50,
+        "y": 30,
+        "vx": -0.9,
+        "vy": -0.004019266180694103
+      },
+      "paddle": {
+        "left": 31.87926985958208,
+        "right": 30.14285718122249
+      },
+      "over": true
+    },
+    "tracker": {
+      "name": "world_absolute_tracker",
+      "n": 12,
+      "left_wins": 8,
+      "left_points": 73,
+      "right_points": 57,
+      "mean_ticks": 5792.916666666667,
+      "rows": [
+        {
+          "seed": 1,
+          "score": {
+            "left": 7,
+            "right": 2
+          },
+          "winner": "left",
+          "ticks": 4706
+        },
+        {
+          "seed": 2,
+          "score": {
+            "left": 7,
+            "right": 3
+          },
+          "winner": "left",
+          "ticks": 5523
+        },
+        {
+          "seed": 3,
+          "score": {
+            "left": 6,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 6293
+        },
+        {
+          "seed": 5,
+          "score": {
+            "left": 7,
+            "right": 5
+          },
+          "winner": "left",
+          "ticks": 7474
+        },
+        {
+          "seed": 7,
+          "score": {
+            "left": 7,
+            "right": 3
+          },
+          "winner": "left",
+          "ticks": 5241
+        },
+        {
+          "seed": 11,
+          "score": {
+            "left": 7,
+            "right": 5
+          },
+          "winner": "left",
+          "ticks": 6456
+        },
+        {
+          "seed": 13,
+          "score": {
+            "left": 5,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 6297
+        },
+        {
+          "seed": 17,
+          "score": {
+            "left": 7,
+            "right": 1
+          },
+          "winner": "left",
+          "ticks": 4510
+        },
+        {
+          "seed": 19,
+          "score": {
+            "left": 3,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 4711
+        },
+        {
+          "seed": 23,
+          "score": {
+            "left": 7,
+            "right": 5
+          },
+          "winner": "left",
+          "ticks": 6774
+        },
+        {
+          "seed": 29,
+          "score": {
+            "left": 7,
+            "right": 5
+          },
+          "winner": "left",
+          "ticks": 6351
+        },
+        {
+          "seed": 31,
+          "score": {
+            "left": 3,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 5179
+        }
+      ]
+    },
+    "intercept": {
+      "name": "origin_relative_intercept",
+      "n": 12,
+      "left_wins": 12,
+      "left_points": 84,
+      "right_points": 1,
+      "mean_ticks": 5944.166666666667,
+      "rows": [
+        {
+          "seed": 1,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5602
+        },
+        {
+          "seed": 2,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5306
+        },
+        {
+          "seed": 3,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5672
+        },
+        {
+          "seed": 5,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 4585
+        },
+        {
+          "seed": 7,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6385
+        },
+        {
+          "seed": 11,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6281
+        },
+        {
+          "seed": 13,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6953
+        },
+        {
+          "seed": 17,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5627
+        },
+        {
+          "seed": 19,
+          "score": {
+            "left": 7,
+            "right": 1
+          },
+          "winner": "left",
+          "ticks": 5753
+        },
+        {
+          "seed": 23,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6297
+        },
+        {
+          "seed": 29,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6635
+        },
+        {
+          "seed": 31,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6234
+        }
+      ]
+    },
+    "intercept_abs": {
+      "name": "world_intercept",
+      "n": 12,
+      "left_wins": 12,
+      "left_points": 84,
+      "right_points": 1,
+      "mean_ticks": 5944.166666666667,
+      "rows": [
+        {
+          "seed": 1,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5602
+        },
+        {
+          "seed": 2,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5306
+        },
+        {
+          "seed": 3,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5672
+        },
+        {
+          "seed": 5,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 4585
+        },
+        {
+          "seed": 7,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6385
+        },
+        {
+          "seed": 11,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6281
+        },
+        {
+          "seed": 13,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6953
+        },
+        {
+          "seed": 17,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5627
+        },
+        {
+          "seed": 19,
+          "score": {
+            "left": 7,
+            "right": 1
+          },
+          "winner": "left",
+          "ticks": 5753
+        },
+        {
+          "seed": 23,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6297
+        },
+        {
+          "seed": 29,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6635
+        },
+        {
+          "seed": 31,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6234
+        }
+      ]
+    },
+    "certainty": {
+      "name": "certainty_gate",
+      "n": 12,
+      "left_wins": 0,
+      "left_points": 5,
+      "right_points": 84,
+      "mean_ticks": 1340.25,
+      "rows": [
+        {
+          "seed": 1,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1489
+        },
+        {
+          "seed": 2,
+          "score": {
+            "left": 1,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1346
+        },
+        {
+          "seed": 3,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1597
+        },
+        {
+          "seed": 5,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1871
+        },
+        {
+          "seed": 7,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 911
+        },
+        {
+          "seed": 11,
+          "score": {
+            "left": 1,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 978
+        },
+        {
+          "seed": 13,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1213
+        },
+        {
+          "seed": 17,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1303
+        },
+        {
+          "seed": 19,
+          "score": {
+            "left": 2,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1413
+        },
+        {
+          "seed": 23,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 617
+        },
+        {
+          "seed": 29,
+          "score": {
+            "left": 0,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1673
+        },
+        {
+          "seed": 31,
+          "score": {
+            "left": 1,
+            "right": 7
+          },
+          "winner": "right",
+          "ticks": 1672
+        }
+      ]
+    },
+    "dual": {
+      "name": "dual_surprise",
+      "n": 12,
+      "left_wins": 12,
+      "left_points": 84,
+      "right_points": 1,
+      "mean_ticks": 5944.166666666667,
+      "rows": [
+        {
+          "seed": 1,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5602
+        },
+        {
+          "seed": 2,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5306
+        },
+        {
+          "seed": 3,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5672
+        },
+        {
+          "seed": 5,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 4585
+        },
+        {
+          "seed": 7,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6385
+        },
+        {
+          "seed": 11,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6281
+        },
+        {
+          "seed": 13,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6953
+        },
+        {
+          "seed": 17,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 5627
+        },
+        {
+          "seed": 19,
+          "score": {
+            "left": 7,
+            "right": 1
+          },
+          "winner": "left",
+          "ticks": 5753
+        },
+        {
+          "seed": 23,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6297
+        },
+        {
+          "seed": 29,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6635
+        },
+        {
+          "seed": 31,
+          "score": {
+            "left": 7,
+            "right": 0
+          },
+          "winner": "left",
+          "ticks": 6234
+        }
+      ]
+    },
+    "tminus": [
+      {
+        "name": "tminus_0",
+        "n": 12,
+        "left_wins": 12,
+        "left_points": 84,
+        "right_points": 1,
+        "mean_ticks": 5944.166666666667,
+        "rows": [
+          {
+            "seed": 1,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5602
+          },
+          {
+            "seed": 2,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5306
+          },
+          {
+            "seed": 3,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5672
+          },
+          {
+            "seed": 5,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 4585
+          },
+          {
+            "seed": 7,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6385
+          },
+          {
+            "seed": 11,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6281
+          },
+          {
+            "seed": 13,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6953
+          },
+          {
+            "seed": 17,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5627
+          },
+          {
+            "seed": 19,
+            "score": {
+              "left": 7,
+              "right": 1
+            },
+            "winner": "left",
+            "ticks": 5753
+          },
+          {
+            "seed": 23,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6297
+          },
+          {
+            "seed": 29,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6635
+          },
+          {
+            "seed": 31,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6234
+          }
+        ]
+      },
+      {
+        "name": "tminus_4",
+        "n": 12,
+        "left_wins": 12,
+        "left_points": 84,
+        "right_points": 1,
+        "mean_ticks": 6133.916666666667,
+        "rows": [
+          {
+            "seed": 1,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5602
+          },
+          {
+            "seed": 2,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5306
+          },
+          {
+            "seed": 3,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6056
+          },
+          {
+            "seed": 5,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5208
+          },
+          {
+            "seed": 7,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6568
+          },
+          {
+            "seed": 11,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6281
+          },
+          {
+            "seed": 13,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6698
+          },
+          {
+            "seed": 17,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5627
+          },
+          {
+            "seed": 19,
+            "score": {
+              "left": 7,
+              "right": 1
+            },
+            "winner": "left",
+            "ticks": 6411
+          },
+          {
+            "seed": 23,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6981
+          },
+          {
+            "seed": 29,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6635
+          },
+          {
+            "seed": 31,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6234
+          }
+        ]
+      },
+      {
+        "name": "tminus_8",
+        "n": 12,
+        "left_wins": 12,
+        "left_points": 84,
+        "right_points": 1,
+        "mean_ticks": 6152.5,
+        "rows": [
+          {
+            "seed": 1,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5602
+          },
+          {
+            "seed": 2,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5306
+          },
+          {
+            "seed": 3,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5155
+          },
+          {
+            "seed": 5,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 4585
+          },
+          {
+            "seed": 7,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6174
+          },
+          {
+            "seed": 11,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6281
+          },
+          {
+            "seed": 13,
+            "score": {
+              "left": 7,
+              "right": 1
+            },
+            "winner": "left",
+            "ticks": 8855
+          },
+          {
+            "seed": 17,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5627
+          },
+          {
+            "seed": 19,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6023
+          },
+          {
+            "seed": 23,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6731
+          },
+          {
+            "seed": 29,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 7128
+          },
+          {
+            "seed": 31,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6363
+          }
+        ]
+      },
+      {
+        "name": "tminus_16",
+        "n": 12,
+        "left_wins": 12,
+        "left_points": 84,
+        "right_points": 3,
+        "mean_ticks": 6295.75,
+        "rows": [
+          {
+            "seed": 1,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5602
+          },
+          {
+            "seed": 2,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5306
+          },
+          {
+            "seed": 3,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5874
+          },
+          {
+            "seed": 5,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5145
+          },
+          {
+            "seed": 7,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6423
+          },
+          {
+            "seed": 11,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6281
+          },
+          {
+            "seed": 13,
+            "score": {
+              "left": 7,
+              "right": 1
+            },
+            "winner": "left",
+            "ticks": 8332
+          },
+          {
+            "seed": 17,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5334
+          },
+          {
+            "seed": 19,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 6133
+          },
+          {
+            "seed": 23,
+            "score": {
+              "left": 7,
+              "right": 1
+            },
+            "winner": "left",
+            "ticks": 7673
+          },
+          {
+            "seed": 29,
+            "score": {
+              "left": 7,
+              "right": 1
+            },
+            "winner": "left",
+            "ticks": 7962
+          },
+          {
+            "seed": 31,
+            "score": {
+              "left": 7,
+              "right": 0
+            },
+            "winner": "left",
+            "ticks": 5484
+          }
+        ]
+      }
+    ],
+    "verdict": {
+      "intercept_beats_tracker": true,
+      "origin_matches_absolute_intercept": true,
+      "dual_beats_certainty": true,
+      "dual_beats_tracker": true,
+      "tminus_miss_rises": true
+    }
+  },
+  "chain": [
+    {
+      "seq": 1,
+      "kind": "rt_pong_learn",
+      "body_hash": "72ec9a3aca6d4b94",
+      "prev_hash": "0000000000000000",
+      "row_hash": "e6fed4edfc72db8e"
+    }
+  ],
+  "tip": "e6fed4edfc72db8e"
+}

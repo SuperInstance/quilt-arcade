@@ -1,0 +1,318 @@
+{
+  "name": "tb_connect4_conjunction",
+  "body": {
+    "experiment": "tb_connect4_conjunction",
+    "protocol": {
+      "gens": 16,
+      "games": 8,
+      "eval": 40,
+      "alpha": 0.1,
+      "opponent": "frozen theta0"
+    },
+    "theta0_heldout": {
+      "wins": 17,
+      "losses": 22,
+      "draws": 1,
+      "n": 40,
+      "win_rate": 0.425
+    },
+    "linear_heldout": {
+      "wins": 25,
+      "losses": 15,
+      "draws": 0,
+      "n": 40,
+      "win_rate": 0.625
+    },
+    "conj_heldout": {
+      "wins": 29,
+      "losses": 11,
+      "draws": 0,
+      "n": 40,
+      "win_rate": 0.725
+    },
+    "shuffled_conj_heldout": {
+      "wins": 15,
+      "losses": 25,
+      "draws": 0,
+      "n": 40,
+      "win_rate": 0.375
+    },
+    "linear_curve": [
+      {
+        "gen": 1,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "win_rate": 50
+      },
+      {
+        "gen": 2,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 3,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "win_rate": 50
+      },
+      {
+        "gen": 4,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 5,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 6,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 7,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 8,
+        "wins": 5,
+        "losses": 2,
+        "draws": 1,
+        "win_rate": 63
+      },
+      {
+        "gen": 9,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 10,
+        "wins": 5,
+        "losses": 2,
+        "draws": 1,
+        "win_rate": 63
+      },
+      {
+        "gen": 11,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 12,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 13,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "win_rate": 50
+      },
+      {
+        "gen": 14,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 15,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "win_rate": 50
+      },
+      {
+        "gen": 16,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      }
+    ],
+    "conj_curve": [
+      {
+        "gen": 1,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 2,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 3,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 4,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 5,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 6,
+        "wins": 7,
+        "losses": 1,
+        "draws": 0,
+        "win_rate": 88
+      },
+      {
+        "gen": 7,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 8,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 9,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 10,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 11,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "win_rate": 50
+      },
+      {
+        "gen": 12,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 13,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "win_rate": 63
+      },
+      {
+        "gen": 14,
+        "wins": 6,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 75
+      },
+      {
+        "gen": 15,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "win_rate": 50
+      },
+      {
+        "gen": 16,
+        "wins": 4,
+        "losses": 4,
+        "draws": 0,
+        "win_rate": 50
+      }
+    ],
+    "linear_theta": {
+      "win": 8,
+      "mine3": 7.1999999999999895,
+      "theirs3": -3.9000000000000026,
+      "center": 7.433333333333335,
+      "giveAway": -3.5000000000000018
+    },
+    "conj_counts": {
+      "mine3": {
+        "p": 172,
+        "n": 42
+      },
+      "win": {
+        "p": 86,
+        "n": 0
+      },
+      "theirs3": {
+        "p": 76,
+        "n": 42
+      },
+      "giveAway": {
+        "p": 76,
+        "n": 42
+      },
+      "theirs3*giveAway": {
+        "p": 76,
+        "n": 42
+      },
+      "mine3*theirs3": {
+        "p": 76,
+        "n": 42
+      }
+    },
+    "verdict": {
+      "conj_beats_theta0": true,
+      "conj_beats_linear": true,
+      "shuffled_not_above_theta0": true
+    }
+  },
+  "chain": [
+    {
+      "seq": 1,
+      "kind": "tb_connect4_conjunction",
+      "body_hash": "a9ea3fb25590d2fb",
+      "prev_hash": "0000000000000000",
+      "row_hash": "695bc8647c7fe94e"
+    }
+  ],
+  "tip": "695bc8647c7fe94e",
+  "wall_ms": 3547
+}

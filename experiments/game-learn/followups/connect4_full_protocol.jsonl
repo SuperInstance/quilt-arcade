@@ -1,0 +1,9 @@
+{"off":0,"hbase":990000,"n":60,"theta0":{"wins":20,"losses":38,"draws":2,"n":60},"linear":{"wins":36,"losses":24,"draws":0,"n":60},"conj":{"wins":40,"losses":20,"draws":0,"n":60}}
+{"off":3,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":67,"losses":33,"draws":0,"n":100},"conj":{"wins":67,"losses":33,"draws":0,"n":100}}
+{"off":1,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":67,"losses":33,"draws":0,"n":100},"conj":{"wins":67,"losses":33,"draws":0,"n":100}}
+{"off":2,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":62,"losses":36,"draws":2,"n":100},"conj":{"wins":67,"losses":33,"draws":0,"n":100}}
+{"off":0,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":62,"losses":36,"draws":2,"n":100},"conj":{"wins":67,"losses":33,"draws":0,"n":100}}
+{"off":5,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":62,"losses":36,"draws":2,"n":100},"conj":{"wins":67,"losses":33,"draws":0,"n":100}}
+{"off":4,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":62,"losses":36,"draws":2,"n":100},"conj":{"wins":67,"losses":33,"draws":0,"n":100}}
+{"off":7,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":62,"losses":36,"draws":2,"n":100},"conj":{"wins":67,"losses":33,"draws":0,"n":100}}
+{"off":6,"hbase":500000,"n":100,"theta0":{"wins":43,"losses":55,"draws":2,"n":100},"linear":{"wins":67,"losses":33,"draws":0,"n":100},"conj":{"wins":58,"losses":41,"draws":1,"n":100}}
