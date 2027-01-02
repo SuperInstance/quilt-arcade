@@ -1,0 +1,62 @@
+{
+  "name": "tb_receipt_gate",
+  "body": {
+    "experiment": "tb_receipt_gate",
+    "honest": {
+      "before": {
+        "win": 6,
+        "mine3": 0,
+        "theirs3": 0,
+        "center": 0.4,
+        "giveAway": 0
+      },
+      "after": {
+        "win": 6.1,
+        "mine3": 0.15000000000000002,
+        "theirs3": 0.1,
+        "center": 1.3,
+        "giveAway": 0.1
+      },
+      "chain_ok": true,
+      "chain_error": null,
+      "receipts": 1,
+      "weights_changed": true
+    },
+    "tampered": {
+      "before": {
+        "win": 6,
+        "mine3": 0,
+        "theirs3": 0,
+        "center": 0.4,
+        "giveAway": 0
+      },
+      "after": {
+        "win": 6,
+        "mine3": 0,
+        "theirs3": 0,
+        "center": 0.4,
+        "giveAway": 0
+      },
+      "chain_ok": false,
+      "chain_error": "chain broken at seq 1",
+      "receipts": 1,
+      "weights_changed": false
+    },
+    "verdict": {
+      "honest_chain_ok": true,
+      "honest_updated": true,
+      "tamper_detected": true,
+      "tamper_weights_restored": true
+    }
+  },
+  "chain": [
+    {
+      "seq": 1,
+      "kind": "tb_receipt_gate",
+      "body_hash": "a6fc13d249eb6c53",
+      "prev_hash": "0000000000000000",
+      "row_hash": "4106e73750bb5b96"
+    }
+  ],
+  "tip": "4106e73750bb5b96"
+}

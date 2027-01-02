@@ -1,0 +1,39 @@
+{
+  "name": "tb_ttt_count",
+  "body": {
+    "experiment": "tb_ttt_count",
+    "train": {
+      "n": 240,
+      "wins": 135,
+      "concepts": 421
+    },
+    "vs_random": {
+      "wins": 48,
+      "losses": 31,
+      "draws": 1,
+      "n": 80,
+      "blank_wins": 39
+    },
+    "vs_center": {
+      "wins": 52,
+      "losses": 22,
+      "draws": 6,
+      "n": 80,
+      "blank_wins": 22
+    },
+    "verdict": {
+      "beats_blank_vs_random": true,
+      "beats_blank_vs_center": true
+    }
+  },
+  "chain": [
+    {
+      "seq": 1,
+      "kind": "tb_ttt_count",
+      "body_hash": "307afe01af82fbea",
+      "prev_hash": "0000000000000000",
+      "row_hash": "fa99e4c9cdbf391f"
+    }
+  ],
+  "tip": "fa99e4c9cdbf391f"
+}
